@@ -1,0 +1,4 @@
+The audio file should be a Wilhelm Scream or similar recognizable scream meme from movies.
+Due to download limitations in this environment, the package maintainer should replace this file with the actual audio file.
+
+For testing purposes, we'll use R code to generate a simple audio notification instead.
