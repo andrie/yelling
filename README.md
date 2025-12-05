@@ -15,7 +15,7 @@ You can install the development version of `yelling` from
 
 ``` r
 # install.packages("devtools")
-devtools::install_github("username/yelling")
+devtools::install_github("andrie/yelling")
 ```
 
 ## Examples
